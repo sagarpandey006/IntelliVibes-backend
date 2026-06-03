@@ -38,4 +38,4 @@ Start the server
 
 ## Authors
 
-- @kunwar awadhiya
+- @Sagar Pandey
